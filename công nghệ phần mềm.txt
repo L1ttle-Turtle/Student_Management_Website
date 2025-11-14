@@ -1,0 +1,21 @@
+Lưu ý công nghệ phần mềm:
+
+Bổ sung:
+
+Thêm hình cho trẻ.
+Cho phép người dùng chỉnh sửa hồ sơ(hình, username, password).
+
+Process : 
+Hoàn thành admin.
+chức năng chính của giáo viên.
+chức năng chính của phụ huynh.
+
+yêu cầu phụ:
+
+thanh toán online( gửi email cho phụ huynh kèm biên lai).
+chat giữa phụ huynh và giáo viên.
+
+deadline : 
+
+20/11/2025
+ 
